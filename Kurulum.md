@@ -11,4 +11,4 @@ ODAK, modern tarayıcı standartlarına (Manifest V3) uygun olarak geliştirilmi
 ## Geliştirici Modunda Manuel Kurulum (Kaynak Koddan)
 1. Bu depoyu bilgisayarınıza klonlayın veya `.zip` olarak indirin:
    ```bash
-   git clone [https://github.com/KULLANICI_ADINIZ/odak.git](https://github.com/KULLANICI_ADINIZ/odak.git)
+   git clone [https://github.com/koyufikirler/odak.git](https://github.com/KULLANICI_ADINIZ/odak.git)
