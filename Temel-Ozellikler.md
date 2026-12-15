@@ -2,7 +2,6 @@
 
 ## 4. `Temel-Ozellikler.md`
 
-```markdown
 # Temel Özellikler
 
 ODAK, web deneyimini dört ana katmanda korur ve sadeleştirir:
