@@ -1,5 +1,5 @@
 ### 🏠 Genel
-* [Ana Sayfa](Home)
+* [Ana Sayfa](Ev)
 * [Kurulum](Kurulum)
 
 ### 🛡️ Özellikler ve Kullanım
